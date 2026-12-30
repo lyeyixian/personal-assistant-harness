@@ -6,7 +6,7 @@ The design changed halfway. v1 was a Python agent framework built on Pydantic AI
 
 ## What's here
 
-- `pa render <dir>` is the only command. It checks `resume.yaml` against its schema. It fails if any `source:` points at an achievement that doesn't exist in the vault, so the resume can't cite work that isn't there. Then it compiles the resume to PDF with Typst, and it fails if the result runs onto a second page.
+- `pa render <dir>` is the only command. It checks `resume.yaml` against its schema. It fails if any `source:` points at an achievement that doesn't exist in the vault, so the resume can't cite work that isn't there. Then it compiles the resume to PDF with Typst. It writes a resume of one or two pages and fails if the result runs onto a third page.
 - [`docs/adr/`](docs/adr) has six decisions, from the choice of agent SDK to the reversal in ADR-0005.
 - [`docs/spec/`](docs/spec) has the specs for the experience store, job-fit analysis and resume generation.
 - [`experiments/agent_loop/`](experiments/agent_loop) has an agent loop written by hand in about 80 lines, a Gemini transport for it, and a [write-up](experiments/agent_loop/WRITEUP.md) that compares each part with Pydantic AI.
